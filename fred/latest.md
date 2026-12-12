@@ -1,30 +1,29 @@
 > Status: success
-> Coverage date: 2026-12-11
-> Generated: 2026-12-11T04:48:29.705675Z
-> Last successful run: 2026-12-10T01:48:09.431771Z
+> Coverage date: 2026-12-12
+> Generated: 2026-12-12T04:33:33.047868Z
+> Last successful run: 2026-12-11T04:49:33.033448Z
 ## Gaming & PlayStation (PS5)
 
-* **The Game Awards 2026 PS5 Showcases (Announced December 10, 2026):** The annual awards ceremony featured major reveals and release windows for upcoming PS5 titles:
-  * ***God of War Laufey:*** Sony Santa Monica unveiled the story trailer for the upcoming PS5 title, confirming a release date of May 20, 2027. Set immediately after Faye’s funeral at the start of 2018's *God of War*, the footage shows her navigating the afterlife of the gods ("the Everywhen") using floral magic, a serpent-shaped bow, and wall-running traversal.
-  * ***Star Wars: Knights of the Old Republic Remake:*** Saber Interactive officially revealed in-engine footage of the long-in-development remake for PS5 and PC. The modernized title features real-time, ground-level combat, expanded narrative arcs, and a fully voiced protagonist performed by Ben Starr and Alix Wilton Regan.
-  * ***The Witcher 4:*** CD Projekt Red debuted the first gameplay trailer for its 2028 release. The footage showed Ciri combating monsters alongside a Griffin School witcher (voiced by Travis Fimmel), teased Geralt and Iorveth, and introduced Lady Gaga as a vampire noble antagonist.
-  * ***BioShock Remake & BioShock: Memento Mori:*** 2K Games announced two franchise projects: a full remake of the original *BioShock* developed by Certain Affinity and Lightkeeper (targeting early 2028 on PS5), alongside the next mainline entry, *BioShock: Memento Mori*.
-  * ***Final Fantasy VII Revelation:*** Square Enix locked in an April 8, 2027 launch date for the conclusion of the remake trilogy, showing open-world exploration and the introduction of Kadaj from *Advent Children*.
-  * ***Resident Evil: Veronica:*** Capcom announced a Fall 2027 release window for its third-person remake of *Resident Evil: Code Veronica*.
-* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* open beta test on PS5, running January 6–13, 2027.
+* **The Game Awards 2026 Results (Announced December 10, 2026):** Rockstar Games' *Grand Theft Auto VI* took home eight awards, headlined by Game of the Year. The title also secured wins for Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action/Adventure Game, Players' Voice, and Best Performance (Manni L. Perez as Lucia). The haul makes *GTA VI* the most-awarded title in the history of the show with 10 lifetime trophies across development and release.
+* **Control Resonant Update 1.5 (Announced December 11, 2026):** Remedy Entertainment deployed patch 1.5 for the PS5 action title, introducing Photo Mode, an additional difficulty setting, new outfits, and performance fixes alongside support for Sony's QSSR graphics upscaling.
+* **Street Fighter 6 x Final Fantasy VII Moveset Revealed (Announced December 10, 2026):** Capcom detailed Tifa Lockhart’s combat mechanics ahead of her January 26, 2027 debut on PS5. In addition to materia attacks, her moveset directly adapts classic brawling throws and animations from 1998's *Ehrgeiz: God Bless the Ring*.
+* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* open beta test on PS5, running January 6–13, 2027, followed by Tifa's arrival in *Street Fighter 6* on January 26, 2027.
 
 ---
 
 ## Florida Gators
 
-* **$1.45 Billion Ben Hill Griffin Stadium Renovation Approved (December 10, 2026):** A committee of the University of Florida Board of Trustees officially approved the financing plan and updated design plans for a comprehensive $1.45 billion modernization of Ben Hill Griffin Stadium. 
-* **Jayden Woods Re-Signs for 2027 (December 10, 2026):** Following transfer portal speculation, All-SEC edge rusher Jayden Woods officially re-signed with the Gators and confirmed he will remain with the program for the 2027 season.
-* **Lincoln Anderson Earns All-Freshman Honors (December 10, 2026):** Florida long snapper Lincoln Anderson was named to the 2026 SEC All-Freshman Team.
-* **Men's Basketball Status & Next Game:** No games have been played since the last briefing.
-  * **Last Result:** Florida 87, Vermont 47 (December 6, 2026)
-  * **Current Record:** Unavailable
-  * **Ranking Changes:** Unchanged since previous polling update
-  * **Next Matchup:** Georgia Tech (date unavailable; win probability unavailable)
+* **Men's Basketball vs. Georgia Tech (December 12, 2026):** No. 9 Florida faces Georgia Tech at noon ET in Orlando.
+  * **Final Score:** Upcoming match
+  * **Record:** Unavailable
+  * **Ranking Changes:** Florida is ranked No. 9 in the AP Top 25 after falling from the top 5 earlier in the week.
+  * **Next-Game Win Probability:** Unavailable
+* **NCAA Volleyball Regional Semifinal vs. BYU (December 10, 2026):** No. 2 regional seed Florida swept BYU 3-0 in Louisville, Kentucky, to advance to the Regional Final (Elite Eight) against the Pittsburgh Panthers.
+  * **Final Score:** Florida 3, BYU 0
+  * **Record:** Unavailable
+  * **Ranking Changes:** Unchanged (No. 2 regional seed)
+  * **Next-Game Win Probability:** Unavailable
+* **Roster Retention & Senior Bowl Invites (December 10–11, 2026):** Edge rusher Jayden Woods confirmed on December 10 that he will return to Florida for the 2027 campaign rather than enter the NCAA transfer portal. On December 11, defensive lineman Emmanuel Oyebadejo officially accepted an invitation to play in the 2027 Senior Bowl.
 
 ---
 
