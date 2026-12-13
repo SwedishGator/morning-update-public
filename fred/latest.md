@@ -1,29 +1,28 @@
 > Status: success
-> Coverage date: 2026-12-12
-> Generated: 2026-12-12T04:33:33.047868Z
-> Last successful run: 2026-12-11T04:49:33.033448Z
-## Gaming & PlayStation (PS5)
+> Coverage date: 2026-12-13
+> Generated: 2026-12-13T03:20:35.550547Z
+> Last successful run: 2026-12-12T04:34:08.029229Z
+## Florida Gators
 
-* **The Game Awards 2026 Results (Announced December 10, 2026):** Rockstar Games' *Grand Theft Auto VI* took home eight awards, headlined by Game of the Year. The title also secured wins for Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action/Adventure Game, Players' Voice, and Best Performance (Manni L. Perez as Lucia). The haul makes *GTA VI* the most-awarded title in the history of the show with 10 lifetime trophies across development and release.
-* **Control Resonant Update 1.5 (Announced December 11, 2026):** Remedy Entertainment deployed patch 1.5 for the PS5 action title, introducing Photo Mode, an additional difficulty setting, new outfits, and performance fixes alongside support for Sony's QSSR graphics upscaling.
-* **Street Fighter 6 x Final Fantasy VII Moveset Revealed (Announced December 10, 2026):** Capcom detailed Tifa Lockhart’s combat mechanics ahead of her January 26, 2027 debut on PS5. In addition to materia attacks, her moveset directly adapts classic brawling throws and animations from 1998's *Ehrgeiz: God Bless the Ring*.
-* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* open beta test on PS5, running January 6–13, 2027, followed by Tifa's arrival in *Street Fighter 6* on January 26, 2027.
+* **Men's Basketball vs. Georgia Tech (December 12, 2026):** No. 9 Florida pulled away in the second half to defeat the Georgia Tech Yellow Jackets 92–77 in Orlando.
+  * **Final Score:** Florida 92, Georgia Tech 77
+  * **Record:** Unavailable
+  * **Ranking Changes:** Unchanged at No. 9 (AP Poll)
+  * **Next Matchup:** Bethune-Cookman on Monday, December 14, 2026 (Win probability: unavailable)
+* **NCAA Volleyball Regional Final vs. Pittsburgh (December 12, 2026):** Florida's postseason run concluded with a 3–0 sweep against the Pittsburgh Panthers in the Elite Eight.
+  * **Final Score:** Pittsburgh 3, Florida 0
+  * **Record:** Unavailable
+  * **Ranking Changes:** Season concluded / eliminated from tournament
+  * **Next Matchup:** N/A
+* **Football Roster & Transfer Portal Moves (December 12, 2026):** Starting safety DJ Coleman confirmed he is returning to the Gators for the 2027 season. Meanwhile, wide receiver TJ Abrams and cornerback CJ Hester both announced their intentions to enter the NCAA transfer portal.
+* **Former Player Legal News (December 11, 2026):** Former Florida running back Chris Rainey was arrested in Marion County, Florida, on domestic battery charges.
 
 ---
 
-## Florida Gators
+## Gaming & PlayStation (PS5)
 
-* **Men's Basketball vs. Georgia Tech (December 12, 2026):** No. 9 Florida faces Georgia Tech at noon ET in Orlando.
-  * **Final Score:** Upcoming match
-  * **Record:** Unavailable
-  * **Ranking Changes:** Florida is ranked No. 9 in the AP Top 25 after falling from the top 5 earlier in the week.
-  * **Next-Game Win Probability:** Unavailable
-* **NCAA Volleyball Regional Semifinal vs. BYU (December 10, 2026):** No. 2 regional seed Florida swept BYU 3-0 in Louisville, Kentucky, to advance to the Regional Final (Elite Eight) against the Pittsburgh Panthers.
-  * **Final Score:** Florida 3, BYU 0
-  * **Record:** Unavailable
-  * **Ranking Changes:** Unchanged (No. 2 regional seed)
-  * **Next-Game Win Probability:** Unavailable
-* **Roster Retention & Senior Bowl Invites (December 10–11, 2026):** Edge rusher Jayden Woods confirmed on December 10 that he will return to Florida for the 2027 campaign rather than enter the NCAA transfer portal. On December 11, defensive lineman Emmanuel Oyebadejo officially accepted an invitation to play in the 2027 Senior Bowl.
+* **Bungie Outlines Marathon Roadmap (Announced December 12, 2026):** Bungie detailed upcoming plans for its PS5 extraction shooter *Marathon*, previewing dedicated Team Deathmatch and PvP modes alongside a major March 2027 update that will introduce individual shell skill-tree progression.
+* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* open beta test on PS5 (running January 6–13, 2027), followed by Tifa Lockhart's addition to *Street Fighter 6* on January 26, 2027.
 
 ---
 
