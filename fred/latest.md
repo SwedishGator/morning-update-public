@@ -1,33 +1,22 @@
 > Status: success
-> Coverage date: 2026-12-15
-> Generated: 2026-12-15T08:57:35.199158Z
-> Last successful run: 2026-12-14T02:41:39.240597Z
-## Gaming & PlayStation (PS5)
-
-* **Outbound 'Meet the Locals' Update Released (Announced December 14, 2026):** Developer-backed content update for open-road exploration title *Outbound* launched on PS5.
-* **The Witcher 4 Protagonist Details (Announced December 14, 2026):** CD Projekt Red confirmed that Ciri will serve as the sole playable protagonist for the new trilogy, while Geralt will appear strictly for non-playable narrative moments symbolizing a "passing of the torch."
-* **Star Wars: Knights of the Old Republic Remake Combat and Voice Details (Announced December 14, 2026):** Saber Interactive and Mad Head Games revealed that the KOTOR remake drops its original D&D d20 foundation for a real-time-with-pause tactical system, utilizing a fully voiced lead cast featuring Ben Starr and Alix Wilton Regan.
-* **Nintendo eShop Anti-Copycat Guidelines (Announced December 14, 2026):** Nintendo updated its developer content guidelines to block low-effort asset-flips and copycat titles effective January 6, 2027.
-* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* open beta test on PS5 running January 6–13, 2027.
-
----
-
+> Coverage date: 2026-12-16
+> Generated: 2026-12-16T05:15:05.774974Z
+> Last successful run: 2026-12-15T09:02:02.968743Z
 ## Florida Gators
 
-* **Women's Basketball vs. Bethune-Cookman (December 14, 2026):** Florida defeated the Bethune-Cookman Wildcats 77–52, powered by a career-high 26 points from Iwuchukwu.
-  * **Final Score:** Florida 77, Bethune-Cookman 52
-  * **Record:** Unavailable
-  * **Ranking Changes:** Unavailable
-  * **Next-Game Win Probability:** Unavailable
-* **Football Honors (December 14, 2026):** Running back Jadan Baugh was named an AP Third-Team All-American.
+* **Roster & Transfer Updates (December 15, 2026):** Tight end Evan Chieca re-signed with the Gators for his fifth year, while freshman quarterback Tramell Jones Jr. is drawing heavy monitoring from QB-needy teams ahead of the upcoming transfer window. In women's volleyball, the program signed outside hitter Becca Kelley and Naomy Govou for the 2027 season.
+* **Bowl Outlook (December 15, 2026):** Florida opened as a slight favorite over the Nebraska Cornhuskers for the upcoming ReliaQuest Bowl scheduled for December 31, 2026.
 
----
+## Gaming & PlayStation (PS5)
+
+* **PlayStation Holiday Sale 2026 (Announced December 15, 2026):** Sony launched regional promotions offering discounts on PS5 hardware peripherals and published software titles.
+* **Cast n Chill PS5 Release Date (Announced December 15, 2026):** Developer-backed casual fishing title *Cast n Chill* was officially dated for a December 21, 2026 release on PS5.
+* **Industry & Microsoft Restructuring (Announced December 15, 2026):** Industry analysts predicted a potential corporate spin-off process for Xbox by 2027 amidst ongoing restructuring under its new leadership.
+* **Next Major Reveal or Release to Watch:** The *Metroid Ravenous* Direct broadcast scheduled by Nintendo for January 7, 2027.
 
 ## League Championship Series
 
 * No fresh update available; source checks failed.
-
----
 
 ## Richmond
 
