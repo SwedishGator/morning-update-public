@@ -1,17 +1,22 @@
 > Status: success
-> Coverage date: 2026-12-24
-> Generated: 2026-12-24T17:56:48.935318Z
-> Last successful run: 2026-12-23T18:15:19.309409Z
-## Gaming & PlayStation (PS5)
+> Coverage date: 2026-12-25
+> Generated: 2026-12-25T17:57:06.469732Z
+> Last successful run: 2026-12-24T17:58:08.786082Z
+## Florida Gators
 
-* **Game of the Year Recognition (Announced December 24, 2026):** *Mortal Shell 2* was highlighted as a leading action-RPG triumph of the year following critical reviews.
-* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* PS5 open beta test, scheduled for January 6–13, 2027.
+* **Men's Basketball vs. Florida A&M Rattlers (December 21, 2026):** Florida defeated the Florida A&M Rattlers 109–48. 
+  * **Final Score:** Florida 109, Florida A&M 48
+  * **Record:** Unavailable
+  * **Ranking Changes:** Florida is ranked No. 8 in the AP Top 25.
+  * **Next-Game Win Probability:** Unavailable (Next matchup: vs. Georgia Tech Yellow Jackets on Saturday, December 26, 2026, at 12:00 PM ET).
+* **Football Roster & Coaching Updates (December 25, 2026):** Wide receiver Davian Groce entered the NCAA transfer portal, while analysts offered early 2027 starting quarterback predictions for head coach Jon Sumrall's squad.
 
 ---
 
-## Florida Gators
+## Gaming & PlayStation (PS5)
 
-* **Football & Recruiting Updates (December 24, 2026):** Florida remains in strong pursuit of four-star offensive tackle Malakhi Dudley and four-star cornerback Tyler Boyd, while quarterback Tramell Jones Jr.'s transfer decision has drawn attention toward the ACC.
+* No fresh PS5-specific hardware or software update available in the current fetch.
+* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* PS5 open beta test, scheduled for January 6–13, 2027.
 
 ---
 
@@ -23,5 +28,5 @@
 
 ## Richmond
 
-No fresh update since the last briefing.
+* No fresh update since the last briefing.
 
