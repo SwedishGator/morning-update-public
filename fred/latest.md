@@ -1,21 +1,18 @@
 > Status: success
-> Coverage date: 2026-12-25
-> Generated: 2026-12-25T17:57:06.469732Z
-> Last successful run: 2026-12-24T17:58:08.786082Z
+> Coverage date: 2026-12-26
+> Generated: 2026-12-26T17:05:07.365433Z
+> Last successful run: 2026-12-25T17:59:25.515154Z
 ## Florida Gators
 
-* **Men's Basketball vs. Florida A&M Rattlers (December 21, 2026):** Florida defeated the Florida A&M Rattlers 109–48. 
-  * **Final Score:** Florida 109, Florida A&M 48
-  * **Record:** Unavailable
-  * **Ranking Changes:** Florida is ranked No. 8 in the AP Top 25.
-  * **Next-Game Win Probability:** Unavailable (Next matchup: vs. Georgia Tech Yellow Jackets on Saturday, December 26, 2026, at 12:00 PM ET).
-* **Football Roster & Coaching Updates (December 25, 2026):** Wide receiver Davian Groce entered the NCAA transfer portal, while analysts offered early 2027 starting quarterback predictions for head coach Jon Sumrall's squad.
+* **Running Back Duke Clark Re-Signs (December 26, 2026):** Running back Duke Clark officially re-signed with Florida, committing to return for the 2027 season to build on his strong sophomore campaign.
+* **ReliaQuest Bowl Outlook (December 26, 2026):** Analysts and betting previews highlighted key matchups as Florida prepares to face the Nebraska Cornhuskers in the ReliaQuest Bowl. (Next game win probability: unavailable).
+* **Power Ranking Standing (December 26, 2026):** Florida maintained a top-10 position in national power rankings following recent committee assessments.
 
 ---
 
 ## Gaming & PlayStation (PS5)
 
-* No fresh PS5-specific hardware or software update available in the current fetch.
+* No fresh PS5-specific hardware or software updates available in the current fetch.
 * **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* PS5 open beta test, scheduled for January 6–13, 2027.
 
 ---
