@@ -1,7 +1,7 @@
 > Status: success
-> Coverage date: 2026-12-31
-> Generated: 2026-12-31T19:03:01.719060Z
-> Last successful run: 2026-12-31T19:02:12.883904Z
+> Coverage date: 2027-01-01
+> Generated: 2027-01-01T19:04:14.002452Z
+> Last successful run: 2027-01-01T19:04:07.130190Z
 ### English Royal Family
 No fresh update available; source checks failed.
 
