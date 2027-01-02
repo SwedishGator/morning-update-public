@@ -1,25 +1,24 @@
 > Status: success
-> Coverage date: 2027-01-01
-> Generated: 2027-01-01T19:04:07.130190Z
-> Last successful run: 2026-12-31T19:03:01.719060Z
+> Coverage date: 2027-01-02
+> Generated: 2027-01-02T17:44:09.296174Z
+> Last successful run: 2027-01-01T19:04:14.002452Z
 ## Florida Gators
 
-* **ReliaQuest Bowl vs. Nebraska Cornhuskers (December 31, 2026):** Florida lost 22–18 to Nebraska in the ReliaQuest Bowl, concluding their season.
-  * **Final Score:** Nebraska 22, Florida 18
+* **Men's Basketball SEC Opener vs. No. 2 Texas (January 2, 2027):** The No. 8 Florida Gators begin SEC play on the road on January 2, 2027, taking on the No. 2 Texas Longhorns. 
+  * **Opponent:** Texas Longhorns
+  * **Final Score:** Unavailable (upcoming matchup)
   * **Record:** Unavailable
-  * **Ranking Changes:** Unavailable
+  * **Ranking Changes:** Florida ranked No. 8; ranking changes unavailable
   * **Next-Game Win Probability:** Unavailable
 
-## Gaming & PlayStation (PS5)
+* **Football Transfer Portal & NFL Draft Departures (January 1–2, 2027):** Following the conclusion of the 2026 season, Florida faces notable roster turnover:
+  * Sophomore defensive lineman Jeramiah McCloud announced his intention to enter the NCAA transfer portal on January 1, 2027.
+  * Backup quarterback Tramell Jones Jr. and cornerback Cormani McClain are also entering the transfer portal as of January 1–2, 2027.
+  * Defensive lineman Emmanuel Oyebadejo confirmed on January 2, 2027, that he is entering the 2027 NFL Draft process.
 
-* **Most-Wanted PS5 Games Feature (January 1, 2027):** PlayStation published a spotlight detailing the most-anticipated PS5 titles of early 2027.
-* **Next Major Reveal or Release to Watch:** The *Vindictus: Defying Fate* PS5 open beta test, scheduled for January 6–13, 2027.
-
-## League Championship Series
-
-* No fresh update available; source checks failed.
+---
 
 ## Richmond
 
-* No fresh update since the last briefing.
+No fresh update since the last briefing.
 
